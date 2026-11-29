@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ViLearn — Speak Vietnamese with your own AI teacher</title>
+<meta name="description" content="ViLearn is an iPhone app that helps you speak Vietnamese through real conversations with an AI teacher. It checks your tones, corrects you gently and explains everything in your own language.">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ViLearn — Speak Vietnamese with your own AI teacher">
+<meta property="og:description" content="Real conversations, tone feedback and explanations in your language.">
+<meta property="og:image" content="https://xuantambk.github.io/vilearn/assets/og-image.png">
+<meta property="og:url" content="https://xuantambk.github.io/vilearn/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="4" y="4" width="13" height="17" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v12"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="./" aria-label="ViLearn home"><img src="assets/logo-mark.svg" alt=""><span class="wordmark">Vi<span>Learn</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="#features">Features</a>
+      <a class="hide-sm" href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div>
+        <span class="eyebrow">Coming soon to iPhone</span>
+        <h1>Speak Vietnamese with your own <em>AI teacher</em></h1>
+        <p class="lead">Talk about anything. ViLearn listens, checks your tones, corrects you gently and explains everything in your own language.</p>
+        <div class="cta-row">
+          <a class="btn btn-dark" href="#faq" aria-disabled="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.8-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-3.9zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg>
+            Coming soon on the App Store
+          </a>
+          <span class="cta-note">Free to start · no credit card</span>
+        </div>
+      </div>
+      <div aria-label="App preview: a conversation with tone feedback" role="img">
+        <div class="phone" aria-hidden="true">
+          <div class="chat-head"><img src="assets/logo-mark.svg" alt=""><div><b>AI teacher</b><small>Ordering coffee · Southern accent</small></div></div>
+          <div class="bubble ai" lang="vi">Chào em! Hôm nay em muốn uống gì?<small lang="en">Hi! What would you like to drink today?</small></div>
+          <div class="bubble me" lang="vi">Cho tôi một ly cà phê sữa <u>đá</u>.</div>
+          <div class="tone-check"><b>Tone check · “đá”</b>It sounded like “đà” (falling). “Đá” means ice — let your voice rise.</div>
+          <div class="bubble ai" lang="vi">Dạ, cà phê sữa đá. Em uống ngọt hay ít ngọt?<small lang="en">Sure, iced milk coffee. Sweet, or less sweet?</small></div>
+          <div class="mic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>Learn Vietnamese by actually speaking it</h2>
+        <p>Not flashcards first. Conversations first — with feedback on the part learners struggle with most: tones.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="icon-tile t-sun"><svg><use href="#i-chat"/></svg></div><h3>Talk about anything</h3><p>Chat with your AI teacher about your day, food, family or travel. You lead, it follows and keeps the conversation going at your level.</p></div>
+        <div class="card"><div class="icon-tile t-sky"><svg><use href="#i-wave"/></svg></div><h3>See your tones</h3><p>Every sentence you say is compared with a native reference voice. Wrong tones are highlighted, with your pitch drawn next to the correct one.</p></div>
+        <div class="card"><div class="icon-tile t-jade"><svg><use href="#i-globe"/></svg></div><h3>Explained in your language</h3><p>Corrections and tips come in your native language, with comparisons that make sense to you. English first; more languages coming.</p></div>
+        <div class="card"><div class="icon-tile t-lilac"><svg><use href="#i-map"/></svg></div><h3>Northern or Southern</h3><p>Choose the accent you want: Hà Nội (6 tones) or Sài Gòn (5 tones). Your teacher speaks and checks you in that accent.</p></div>
+        <div class="card"><div class="icon-tile t-coral"><svg><use href="#i-cards"/></svg></div><h3>Real-life situations</h3><p>Ordering coffee, the market, taking a ride, meeting the family — practice the moments you will actually live.</p></div>
+        <div class="card"><div class="icon-tile t-jade"><svg><use href="#i-trend"/></svg></div><h3>Progress you can feel</h3><p>Track speaking time, your streak and accuracy for each tone, so you know exactly what to practice next.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="container tone-demo">
+      <div>
+        <h2>Tones, finally made visible</h2>
+        <p>Vietnamese has five or six tones, and the same syllable can mean completely different things: <b lang="vi">ma, má, mà, mả, mã, mạ</b>. ViLearn draws your pitch next to a native reference so you can see — not just hear — what to fix.</p>
+        <p>One clear tip at a time, in your language. Try again, and watch the lines match.</p>
+      </div>
+      <div class="chart-card" role="img" aria-label="Chart: the reference pitch for đá rises, the learner's pitch falls">
+        <div class="word" lang="vi">đá</div>
+        <div class="meaning">ice · <span lang="vi">sắc</span> tone (rising)</div>
+        <svg viewBox="0 0 320 130" width="100%" height="130" preserveAspectRatio="none" aria-hidden="true">
+          <g stroke="#E7EAEF"><path d="M0 20H320M0 65H320M0 110H320"/></g>
+          <path d="M10 76 C80 74 140 66 190 49 C230 36 272 24 310 16" fill="none" stroke="#087F63" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M10 72 C80 76 150 89 200 101 C240 109 284 114 310 116" fill="none" stroke="#E5484D" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+        </svg>
+        <div class="legend"><span><i style="display:block;width:16px;height:3px;border-radius:2px;background:#087F63"></i>Native reference</span><span><i style="display:block;width:16px;border-top:3px dashed #E5484D"></i>You</span></div>
+        <div class="tones" lang="vi">
+          <div>ma<small lang="en">flat</small></div><div>mà<small lang="en">falling</small></div><div style="background:var(--primarySoft);color:var(--primary)">má<small lang="en">rising</small></div><div>mả<small lang="en">dipping</small></div><div>mã<small lang="en">broken</small></div><div>mạ<small lang="en">heavy</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="container">
+      <div class="section-title"><h2>How it works</h2><p>Set up in about a minute. Then just start talking.</p></div>
+      <div class="steps">
+        <div class="step"><h3>Tell us about you</h3><p>Your native language, the accent you want, your level and how much time you have each day.</p></div>
+        <div class="step"><h3>Talk with your teacher</h3><p>Speak Vietnamese — or ask in your own language when you're stuck. Your teacher replies and keeps it natural.</p></div>
+        <div class="step"><h3>Fix one thing at a time</h3><p>See the most important correction, compare your tone, try again. New words go to your notebook automatically.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band">
+    <div class="container">
+      <div class="section-title"><h2>Questions</h2></div>
+      <div class="faq">
+        <details><summary>When can I download ViLearn?</summary><p>ViLearn is in development for iPhone. It will be available on the App Store soon — this page will link to it on launch day.</p></details>
+        <details><summary>Who is ViLearn for?</summary><p>Anyone who wants to speak Vietnamese: people living in Vietnam, partners and families of Vietnamese speakers, and Vietnamese heritage learners who want to talk with relatives.</p></details>
+        <details><summary>Which languages does the teacher explain in?</summary><p>English at launch. Japanese, Korean and Chinese are next. Each native language has its own separate profile and progress.</p></details>
+        <details><summary>Do I need an account?</summary><p>No. You can start as a guest. Sign in with Apple or Google if you want to keep your progress safe across devices.</p></details>
+        <details><summary>What happens to my voice recordings?</summary><p>Your voice is processed to understand what you said and check your tones. Recordings are not sold and are not kept after processing unless you choose to share them. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <h2>Start speaking Vietnamese</h2>
+        <p>Your own AI teacher, in your pocket. Coming soon to iPhone.</p>
+        <a class="btn" href="support.html">Get in touch</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© 2026 ViLearn</span>
+    <nav aria-label="Footer"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="support.html">Support</a></nav>
+  </div>
+</footer>
+</body>
+</html>

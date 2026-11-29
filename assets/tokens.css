@@ -1,0 +1,78 @@
+/* GENERATED from design/tokens.json by tools/gen_tokens.py — DO NOT EDIT. */
+:root{
+  --primary:#087F63;
+  --primaryBright:#14B88A;
+  --primarySoft:#E3F6EF;
+  --coral:#D4402C;
+  --coralBright:#FF7A66;
+  --coralSoft:#FFEDE9;
+  --sun:#FFC94D;
+  --sunInk:#7A5600;
+  --sunSoft:#FFF5D9;
+  --sky:#1F6FBF;
+  --skySoft:#E6F1FD;
+  --lilac:#5B48D6;
+  --lilacSoft:#EEEBFD;
+  --ink:#151A22;
+  --ink2:#5A6372;
+  --ink3:#8C94A1;
+  --line:#E7EAEF;
+  --bg:#F6F7F9;
+  --surface:#FFFFFF;
+  --wrong:#C42B30;
+  --wrongLine:#E5484D;
+  --wrongSoft:#FDECEC;
+  --space-xxs:4px;
+  --space-xs:8px;
+  --space-sm:12px;
+  --space-md:16px;
+  --space-lg:20px;
+  --space-xl:24px;
+  --space-xxl:32px;
+  --space-xxxl:40px;
+  --radius-sm:12px;
+  --radius-md:16px;
+  --radius-lg:20px;
+  --radius-sheet:24px;
+  --size-button:56px;
+  --size-option:62px;
+  --size-tabBar:84px;
+  --size-mic:72px;
+  --size-avatar:40px;
+  --shadow-card:0px 1px 2px rgba(21,26,34,0.04),0px 4px 16px rgba(21,26,34,0.06);
+  --shadow-sheet:0px -8px 32px rgba(21,26,34,0.12);
+  --font-family:'Be Vietnam Pro',system-ui,-apple-system,sans-serif;
+}
+[data-theme=dark]{
+  --primary:#2BD4A4;
+  --primaryBright:#1FCB98;
+  --primarySoft:#12302A;
+  --coral:#FF8A78;
+  --coralBright:#FF8A78;
+  --coralSoft:#3A221E;
+  --sun:#FFC94D;
+  --sunInk:#FFD978;
+  --sunSoft:#3A321C;
+  --sky:#7DB8F5;
+  --skySoft:#1A2A3D;
+  --lilac:#A99BF5;
+  --lilacSoft:#25213F;
+  --ink:#EEF1F5;
+  --ink2:#A3ACB9;
+  --ink3:#6F7886;
+  --line:#262C36;
+  --bg:#0E1116;
+  --surface:#171B22;
+  --wrong:#FF7B7F;
+  --wrongLine:#FF6B70;
+  --wrongSoft:#3A1F21;
+}
+.t-largeTitle{font-size:30px;line-height:38px;font-weight:700;letter-spacing:-0.3px}
+.t-title{font-size:24px;line-height:32px;font-weight:600;letter-spacing:-0.3px}
+.t-title3{font-size:20px;line-height:28px;font-weight:600;letter-spacing:0px}
+.t-vietLarge{font-size:26px;line-height:36px;font-weight:500;letter-spacing:0px}
+.t-body{font-size:17px;line-height:26px;font-weight:400;letter-spacing:0px}
+.t-bodyStrong{font-size:17px;line-height:26px;font-weight:600;letter-spacing:0px}
+.t-callout{font-size:15px;line-height:22px;font-weight:400;letter-spacing:0px}
+.t-footnote{font-size:13px;line-height:18px;font-weight:500;letter-spacing:0px}
+.t-caption{font-size:11px;line-height:14px;font-weight:600;letter-spacing:0.2px}
