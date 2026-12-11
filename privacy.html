@@ -29,7 +29,7 @@
   <h2>1. Information we collect</h2>
   <table>
     <tr><th>What</th><th>When</th><th>Why</th></tr>
-    <tr><td><b>Account details</b>: name, email address and a user ID from Sign in with Apple or Google</td><td>Only if you choose to sign in. Guests don't create an account.</td><td>To keep your profile and progress tied to you and available on your devices.</td></tr>
+    <tr><td><b>Account details</b>: name, email address and a user ID from Sign in with Apple or Google</td><td>Only if you choose to sign in. Guests get an anonymous account with no name or email, so the app can talk to our service.</td><td>To keep your profile and progress tied to you and available on your devices.</td></tr>
     <tr><td><b>Learning profile</b>: native language, accent (Northern/Southern), level, goal, daily practice time</td><td>During onboarding and in Settings.</td><td>To personalize lessons and explanations.</td></tr>
     <tr><td><b>Learning data</b>: words you learn, mistakes, tone accuracy, streaks, speaking time</td><td>While you use the app.</td><td>To show your progress and choose what to practice next.</td></tr>
     <tr><td><b>Voice and text you produce</b>: recordings of what you say and the transcripts</td><td>Only when you use speaking features and tap the microphone.</td><td>To understand what you said, check your pronunciation and tones, and let your AI teacher reply.</td></tr>
@@ -41,8 +41,10 @@
   <ul>
     <li>Tone analysis (comparing the pitch of your voice with a reference voice) runs on your iPhone.</li>
     <li>Premium members can download offline teacher voices. The voice files come from our own Google Cloud Storage; the download sends no personal data (like any download, the server sees your IP address). The voices then run on your iPhone, and the text they read stays on your device.</li>
-    <li>To understand your speech and generate your teacher's replies, audio and text are sent securely to our service and processed by Google Cloud (speech recognition, Gemini AI models and text-to-speech).</li>
-    <li>Recordings are processed to answer you and are then deleted. We keep them longer only if you explicitly opt in to help improve pronunciation feedback; you can turn this off at any time.</li>
+    <li><b>Speech recognition:</b> while you speak, your audio is sent to Apple's speech recognition service (or processed on your iPhone when supported) to turn it into text. Apple's privacy policy applies.</li>
+    <li><b>Your AI teacher:</b> the text of what you said (and, in some cases, your audio) is sent securely to our service and processed by Google Cloud (Gemini AI models and speech recognition) to understand you and write the teacher's reply.</li>
+    <li><b>Teacher voice:</b> the text your teacher reads may be sent to VieNeu, our Vietnamese text-to-speech provider, to create audio. It is not linked to your account. With offline teacher voices (Premium), this happens on your iPhone instead.</li>
+    <li>Recordings are processed to answer you and are then deleted. We do not keep your recordings.</li>
     <li>We do not use your recordings or conversations to train third-party AI models, and we do not sell them.</li>
     <li>AI-generated replies and corrections can be wrong. Treat them as practice help, not as professional advice.</li>
   </ul>
@@ -50,7 +52,8 @@
   <h2>3. Where your data is stored</h2>
   <ul>
     <li><b>On your device:</b> your learning profile and progress.</li>
-    <li><b>Firebase Authentication (Google):</b> your sign-in account, if you sign in.</li>
+    <li><b>Firebase Authentication (Google):</b> your sign-in account (or an anonymous account for guests).</li>
+    <li><b>Firebase Firestore (Google):</b> your account record: email (if you sign in), the number of practice turns used, and your Premium status from the App Store.</li>
     <li><b>Google Cloud:</b> processing of voice and AI requests, as described above.</li>
   </ul>
   <p>These providers act on our behalf under their own security and privacy commitments. Data may be processed in countries other than yours, including the United States and Singapore, with appropriate safeguards.</p>
