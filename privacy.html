@@ -33,6 +33,7 @@
     <tr><td><b>Learning profile</b>: native language, accent (Northern/Southern), level, goal, daily practice time</td><td>During onboarding and in Settings.</td><td>To personalize lessons and explanations.</td></tr>
     <tr><td><b>Learning data</b>: words you learn, mistakes, tone accuracy, streaks, speaking time</td><td>While you use the app.</td><td>To show your progress and choose what to practice next.</td></tr>
     <tr><td><b>Voice and text you produce</b>: recordings of what you say and the transcripts</td><td>Only when you use speaking features and tap the microphone.</td><td>To understand what you said, check your pronunciation and tones, and let your AI teacher reply.</td></tr>
+    <tr><td><b>A random app install ID</b> for guests</td><td>When you use ViLearn without signing in.</td><td>The app creates a random ID and keeps it in your iPhone's Keychain, so the free guest turns are counted per iPhone even if you reinstall the app. It is not linked to your name, Apple ID or advertising ID; we store only a one-way hash of it with the number of guest turns used.</td></tr>
     <tr><td><b>Purchase status</b></td><td>If you subscribe.</td><td>To unlock Premium. Payments are handled by Apple; we never see your card details.</td></tr>
   </table>
   <p>We do not collect your contacts, precise location, photos, or advertising identifiers. The app does not currently use third-party analytics or advertising SDKs. If that changes, we will update this policy first.</p>
@@ -53,7 +54,7 @@
   <ul>
     <li><b>On your device:</b> your learning profile and progress.</li>
     <li><b>Firebase Authentication (Google):</b> your sign-in account (or an anonymous account for guests).</li>
-    <li><b>Firebase Firestore (Google):</b> your account record: email (if you sign in), the number of practice turns used, and your Premium status from the App Store.</li>
+    <li><b>Firebase Firestore (Google):</b> your account record: email (if you sign in), the number of practice turns used, and your Premium status from the App Store; for guests, the hashed install ID and its count of guest turns.</li>
     <li><b>Google Cloud:</b> processing of voice and AI requests, as described above.</li>
   </ul>
   <p>These providers act on our behalf under their own security and privacy commitments. Data may be processed in countries other than yours, including the United States and Singapore, with appropriate safeguards.</p>
